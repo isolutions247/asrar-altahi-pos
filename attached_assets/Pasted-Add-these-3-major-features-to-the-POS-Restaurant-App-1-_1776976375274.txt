@@ -1,0 +1,127 @@
+Add these 3 major features to the POS Restaurant App:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+### 1️⃣ LOGIN SYSTEM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TWO USER ROLES:
+
+🔴 ADMIN LOGIN:
+- Username: admin
+- Password: (set in settings)
+- Can access: Everything
+  • Menu Editor
+  • Order History
+  • VAT Reports
+  • Settings (change prices, users)
+  • Delete orders
+
+🟢 CASHIER / USER LOGIN:
+- Username: cashier1, cashier2 etc.
+- Password: set by admin
+- Can access: Billing screen ONLY
+  • Take orders
+  • Print receipts
+  • Cannot change prices
+  • Cannot see reports
+
+LOGIN SCREEN:
+- Restaurant logo + name on top
+- Username + Password fields
+- Login button
+- Session saved in storage
+- Auto logout after 8 hours
+- Show logged-in user name in header
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+### 2️⃣ CLOUD BACKUP (Firebase)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+USE: Firebase Firestore (free tier)
+
+WHAT GETS SAVED:
+- Every order automatically saved to cloud
+- Menu items and prices
+- User accounts
+- Settings
+
+HOW IT WORKS:
+- Order placed → saved locally first
+- Then auto-synced to Firebase cloud
+- Green dot = online + synced ✅
+- Yellow dot = offline (saved locally) ⚠️
+- When internet returns → auto sync
+
+BACKUP FEATURES:
+- "Backup Now" button in settings
+- Last backup time shown
+- Export all data as JSON file
+- Export all orders as Excel/CSV
+- Restore from backup option
+
+SHOW IN HEADER:
+- 🟢 Cloud Synced
+- 🟡 Offline Mode
+- 🔴 Sync Failed
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+### 3️⃣ VAT SUMMARY REPORTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+REPORT SCREEN (Admin only):
+
+THREE VIEWS:
+📅 DAILY REPORT:
+  Date: 23 April 2026
+  ─────────────────────────────
+  Total Orders:        24
+  Total Sales:    SAR 1,840.00
+  Base Amount:    SAR 1,600.00
+  VAT 15%:          SAR 240.00
+  ─────────────────────────────
+  Net Revenue:    SAR 1,600.00
+
+📅 WEEKLY REPORT:
+  Week: 20-26 April 2026
+  Total Orders:        156
+  Total Sales:   SAR 12,500.00
+  Base Amount:   SAR 10,869.57
+  VAT 15%:        SAR 1,630.43
+
+📅 MONTHLY REPORT:
+  Month: April 2026
+  Total Orders:        620
+  Total Sales:   SAR 48,000.00
+  Base Amount:   SAR 41,739.13
+  VAT 15%:        SAR 6,260.87
+
+EXTRA FEATURES:
+- Bar chart showing daily sales graph
+- Best selling items list
+- Peak hours analysis
+- Filter by date range (custom)
+- Print VAT Report button
+- Export as PDF for ZATCA filing
+- Each report shows:
+  • Total invoices count
+  • Total amount collected
+  • VAT amount (15%)
+  • Base amount (ex VAT)
+  • Average order value
+
+ZATCA COMPLIANCE:
+- Report format matches Saudi tax authority
+- Ready for VAT return filing
+- Arabic + English bilingual report
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### TECH STACK:
+- React + Tailwind CSS
+- Firebase Firestore for cloud backup
+- Firebase Auth OR custom login with JWT
+- window.storage for offline fallback
+- recharts for graphs/charts
+- VAT Inclusive pricing (price ÷ 1.15)
+- Currency: SAR ر.س
+- Language: English + Arabic support

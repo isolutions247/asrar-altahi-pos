@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "dMe34x2M14qYb1OiOVIqM"
+uri = "file://exports/asrar-pos-app.tar.gz"
+type = "unspecified"
+title = "Asrar Altahi Almomaiz POS — Complete App Source"
+
+[[outputs]]
+id = "fbowUaFg5p_wocB4-0w4t"
+uri = "file://exports/asrar-pos-source.tar.gz"
+type = "unspecified"
+title = "Asrar POS — source archive (1.2 MB)"
